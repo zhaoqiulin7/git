@@ -1,0 +1,51 @@
+# 系统/编辑器
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.swp
+*.swo
+*~
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# 工作区数据（WorkBuddy 内部，不入库）
+.workbuddy/
+
+# 依赖与构建产物
+node_modules/
+dist/
+build/
+out/
+target/
+*.pyc
+__pycache__/
+.venv/
+venv/
+*.egg-info/
+
+# 日志与临时文件
+*.log
+logs/
+tmp/
+temp/
+*.tmp
+
+# 环境与密钥
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+credentials.json
+
+# 压缩包与二进制大文件
+*.zip
+*.7z
+*.rar
+*.tar.gz
+*.exe
+*.dll
